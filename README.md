@@ -9,7 +9,7 @@ Part of the [bare-swift](https://github.com/bare-swift) ecosystem.
 Add to your `Package.swift`:
 
 ```swift
-.package(url: "https://github.com/bare-swift/swift-mime.git", from: "0.1.0")
+.package(url: "https://github.com/bare-swift/swift-mime.git", from: "1.0.0")
 ```
 
 Then depend on the `MIME` product:
@@ -36,7 +36,7 @@ MIMEType.multipartFormData             // .multipart/form-data
 
 ## Scope
 
-`swift-mime` ships v0.1 with:
+`swift-mime` ships with:
 
 - `MIMEType` value type (Sendable, Equatable, Hashable).
 - Parser per RFC 9110 § 5.6.2 / § 8.3 — token + quoted-string parameter syntax.
@@ -44,7 +44,7 @@ MIMEType.multipartFormData             // .multipart/form-data
 - ~50 curated IANA media-type constants on `MIMEType` covering common HTTP, RPC, image, audio/video, multipart, and font formats.
 - `MIMEError` typed-throws enum.
 
-Out of scope for v0.1: the full IANA registry (~2,000 entries — that's data, not code), structured-suffix parsing (RFC 6839), MIME header decoding (RFC 2047), and multipart body parsing.
+Out of scope: the full IANA registry (~2,000 entries — that's data, not code), structured-suffix parsing (RFC 6839), MIME header decoding (RFC 2047), and multipart body parsing.
 
 ## Documentation
 
